@@ -1,0 +1,115 @@
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  margin: 0;
+  background-color: #fff;
+}
+
+.container{
+  width: 80%;
+  margin: 0 auto;
+}
+
+  /* 상단 사용자 */
+  .header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+  }
+  .user-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .status-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: gray;
+  }
+
+  /* 탭 메뉴 */
+  .tabs {
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    margin: 0 30px;
+    width: 100%;
+  }
+  .tab {
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 15px;
+    border-bottom: 1px solid transparent;
+    transition: all 0.3s ease;
+  }
+  /* .tab.active {
+    color: #1a73e8;
+    border-bottom: 2px solid #1a73e8;
+    font-weight: bold;
+    transform: scale(1.05);
+  } */
+    .tab:hover {
+    color: #0066ff;
+    border-bottom: 1px solid #1a73e8;
+  }
+
+  /* 검색창 */
+  .search-box {
+    margin: 20px 30px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 40px;
+    padding: 10px 20px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+  }
+  .search-box input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+  }
+  .search-box .icon {
+    font-size: 18px;
+    color: #666;
+    margin-right: 10px;
+  }
+
+  /* 테이블 */
+  table {
+    width: calc(100% - 60px);
+    margin: 0 auto 30px;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 14px;
+  }
+  table thead {
+    border-bottom: 1px solid #ccc;
+  }
+  table th, table td {
+    padding: 14px 8px;
+  }
+  table tbody tr {
+    border-bottom: 1px solid #eee;
+  }
+
+  /* 버튼 */
+  .btn {
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    border: none;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  .btn.active {
+    background: #1a73e8;
+    color: #fff;
+  }
+  .btn.disabled {
+    background: #ccc;
+    color: #fff;
+    cursor: not-allowed;
+  }

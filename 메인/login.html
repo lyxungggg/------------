@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<link rel="stylesheet" href="./login.css">
+<head>
+  <meta charset="UTF-8">
+  <title>수강 신청</title>
+</head>
+<body>
+  <div class="container">
+    <!-- 상단 사용자 -->
+    <div class="header">
+      <div class="user-status">
+        <div class="status-dot"></div>
+        <span>김땡땡 학생</span>
+      </div>
+    </div>
+
+    <!-- 탭 -->
+    <div class="tabs">
+      <div class="tab active">과목 선택</div>
+      <div class="tab">마이 페이지</div>
+    </div>
+
+    <!-- 검색창 -->
+    <div class="search-box">
+      <span class="icon">🔍</span>
+      <input type="text" placeholder="과목명, 이름, 학년 검색">
+    </div>
+
+    <script>
+      // 버튼 hover 효과
+      const buttons = document.querySelectorAll('.btn.active');
+      buttons.forEach(btn => {
+        btn.addEventListener('mouseover', () => {
+          btn.style.backgroundColor = '#1558b0';
+        });
+        btn.addEventListener('mouseout', () => {
+          btn.style.backgroundColor = '#1a73e8';
+        });
+      });
+    </script>
+  </div>
+
+</body>
+</html>
