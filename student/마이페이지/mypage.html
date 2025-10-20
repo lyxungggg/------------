@@ -8,19 +8,22 @@
 </head>
 <body>
     <div class="container">
-        <header>
+
+        <!-- 탭 -->
+        <div class="tabs">
+        <div class="tab active" onClick="location.href='../메인/login.html'">과목 선택</div>
+        <div class="tab" onClick="location.href='./mypage.html'">마이 페이지</div>
+        <form action=".", method="post">
+            <input class="search-txt" type="text" placeholder="검색어를 입력해 주세요">
+            <button class="search-btn" type="submit">찾기</button>
+        </form>
         <div class="header">
             <div class="user-status">
-                <div class="status-dot"></div>
-                <span>김땡땡 학생</span>
+            <div class="status-dot"></div>
+            <span>김땡땡 학생</span>
             </div>
         </div>
-
-        <div class="tabs">
-            <div class="tab active">과목 선택</div>
-            <div class="tab">마이 페이지</div>
         </div>
-    </header>
 
     <main>
         <section class="profile-box">

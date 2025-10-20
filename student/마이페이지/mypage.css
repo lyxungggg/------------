@@ -31,6 +31,7 @@ body {
 
   /* 탭 메뉴 */
   .tabs {
+    height: 80px;
     display: flex;
     border-bottom: 1px solid #ccc;
     margin: 0 30px;
@@ -53,6 +54,14 @@ body {
     border-bottom: 1px solid #1a73e8;
   }
 
+  .search-txt{
+    border-radius: 15px;
+    border: 1px solid black;
+    height: 20px;
+    width: 350px;
+    padding: 10px;
+  }
+  .search-btn
   
   /* 프로필 박스 */
   .profile-box {
